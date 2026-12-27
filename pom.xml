@@ -53,7 +53,7 @@
     <!-- Dependencies versions -->
     <jobMacro.version>2.0</jobMacro.version>
     <jwPlayer.version>2.1.5</jwPlayer.version>
-    <livetableCheckbox.version>1.0.6</livetableCheckbox.version>
+    <livetableCheckbox.version>1.1.0</livetableCheckbox.version>
   </properties>
   <modules>
     <module>html</module>
